@@ -3,7 +3,7 @@
 - **Date Observed:** 14th of December 2026
 - **Threat Type:** Advance-Fee Task Scam / Traffic Distribution System (TDS) / Android Dropper Lure
 - **Target Region:** Spain (`+34` MSISDN prefix)
-- **Status:** Reported to national CERT and law enforcement authorities (INCIBE and Policia Nacional)
+- **Status:** Reported to national CERT and law enforcement authorities (INCIBE-CERT and Policía Nacional)
 
 ---
 
@@ -67,3 +67,9 @@ On the 14th of December 2026, an automated WhatsApp group-addition campaign (`FC
 1. **Messaging Privacy Hardening:** Configure WhatsApp **Settings > Privacy > Groups** to **My Contacts** (or **My Contacts Except...**) to block automated mass-group additions by unknown international numbers.
 2. **Android Sideloading Restrictions:** Keep **Install unknown apps** disabled across all browsers and messaging clients, and enforce **Google Play Protect**.
 3. **Network / DNS Filtering:** Block unverified URL shortener redirect chains and newly registered domains at the DNS/resolver level where possible.
+
+## 6. Methodology & Observation Notes
+
+- **Passive Triage:** Group metadata, administrative MSISDN country prefixes, and scripted recruitment messages were documented directly from the unsolicited WhatsApp group without engaging the threat actors or executing any downloaded binaries.
+- **Redirect & Cloaking Verification:** The `s[.]id` redirect chain was inspected under controlled browser configurations across desktop and mobile User-Agent profiles to verify HTTP `302` routing differences and device filtering behavior.
+- **Responsible Reporting:** Complete unredacted artifacts, originating phone numbers, and full redirect logs were submitted to INCIBE-CERT and Policía Nacional prior to publishing this sanitized summary.

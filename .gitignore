@@ -1,0 +1,25 @@
+# Raw evidence & unredacted PII (OPSEC)
+raw_evidence/
+screenshots_raw/
+*.pcap
+*.pcapng
+*.har
+*.eml
+*.msg
+*.sqlite
+*.db
+*.csv
+*.xlsx
+
+# Secrets & environment variables
+.env
+*.key
+*.pem
+secrets.*
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
